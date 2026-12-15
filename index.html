@@ -32,22 +32,6 @@
             </div>
 
             <button type="submit" id="btn-submit-booking" class="w-full py-3.5 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white font-bold text-sm shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2 transition-all">
-<!-- ... existing code ... -->
-      // Dans la méthode submitBooking :
-      // ... existing code ...
-        const instructions = document.getElementById('input-instructions').value.trim();
-        const price = parseFloat(this.calculatePrice(this.selectedService, distance).toFixed(2));
-        const paymentRef = 'PG-' + Math.floor(1000 + Math.random() * 9000);
-
-        const rideData = {
-// ... existing code ...
-      // Dans la méthode renderPaymentScreen :
-      // ... existing code ...
-        const srv = SERVICES[targetRide.serviceType] || SERVICES.transport;
-        const iban = 'FR76 2823 3000 0175 4768 71543';
-        const bic = 'REVOFRP2';
-        const holder = 'Benoît David';
-        const refCode = targetRide.paymentRef || ('PG-' + targetRide.id.slice(-4).toUpperCase());
 
         container.innerHTML = `
 <!-- ... existing code ... -->
