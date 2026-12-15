@@ -1,0 +1,55 @@
+<!-- ... existing code ... -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProxyGo — Transport, Livraison & Convoyage Local</title>
+  
+  <!-- Tailwind CSS -->
+<!-- ... existing code ... -->
+      <!-- Brand Logo -->
+      <div class="flex items-center gap-2.5 cursor-pointer" onclick="app.navigate('services')">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 flex items-center justify-center text-white shadow-md shadow-blue-600/20">
+          <i data-lucide="navigation" class="w-5 h-5 fill-current"></i>
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-lg tracking-tight text-slate-900 block leading-none">ProxyGo</span>
+          <span class="text-[11px] font-medium text-slate-500 tracking-wide">MOBILITÉ & COLIS LOCAUX</span>
+        </div>
+      </div>
+
+      <!-- Mode Switcher (Client / Chauffeur) -->
+<!-- ... existing code ... -->
+
+      <!-- SCREEN 1: SERVICE SELECTION -->
+      <section id="screen-services" class="space-y-6 animate-fadeIn">
+        <div class="bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl p-6 sm:p-8 text-white shadow-lg relative overflow-hidden">
+          <div class="relative z-10 max-w-xl">
+<!-- ... existing code ... -->
+              <div class="p-3 rounded-xl bg-blue-50/80 border border-blue-100 text-xs text-blue-800 flex items-start gap-2.5 mb-5">
+                <i data-lucide="shield-check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i>
+                <span>Votre demande sera immédiatement visible par les chauffeurs locaux connectés à ProxyGo.</span>
+              </div>
+            </div>
+
+            <button type="submit" id="btn-submit-booking" class="w-full py-3.5 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white font-bold text-sm shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2 transition-all">
+<!-- ... existing code ... -->
+      // Dans la méthode submitBooking :
+      // ... existing code ...
+        const instructions = document.getElementById('input-instructions').value.trim();
+        const price = parseFloat(this.calculatePrice(this.selectedService, distance).toFixed(2));
+        const paymentRef = 'PG-' + Math.floor(1000 + Math.random() * 9000);
+
+        const rideData = {
+// ... existing code ...
+      // Dans la méthode renderPaymentScreen :
+      // ... existing code ...
+        const srv = SERVICES[targetRide.serviceType] || SERVICES.transport;
+        const iban = 'FR76 2823 3000 0175 4768 71543';
+        const bic = 'REVOFRP2';
+        const holder = 'Benoît David';
+        const refCode = targetRide.paymentRef || ('PG-' + targetRide.id.slice(-4).toUpperCase());
+
+        container.innerHTML = `
+<!-- ... existing code ... -->
+</body>
+</html>
